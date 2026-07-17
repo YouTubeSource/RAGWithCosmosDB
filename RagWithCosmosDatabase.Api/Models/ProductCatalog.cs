@@ -1,0 +1,48 @@
+﻿namespace RagWithCosmosDatabase.Api.Models;
+
+public static class ProductCatalog
+{
+    public static readonly IReadOnlyList<Product> Items =
+    [
+        new Product { Id = "1",  Category = "outerwear", Price = 189.00m, Title = "Alpine Storm Jacket",
+            Description = "Insulated winter jacket with a fully windproof and waterproof shell, sealed seams, built for heavy snow and freezing rain." },
+        new Product { Id = "2",  Category = "casual",    Price = 39.00m,  Title = "Everyday Cotton T-Shirt",
+            Description = "Basic soft cotton t-shirt for daily wear, lightweight and easy to layer." },
+        new Product { Id = "3",  Category = "accessories", Price = 24.00m, Title = "Canvas Baseball Cap",
+            Description = "Structured cotton cap with a curved brim for casual wear and light sun coverage." },
+        new Product { Id = "4",  Category = "footwear",  Price = 89.00m,  Title = "Retro Leather Sneakers",
+            Description = "Comfortable low-top sneakers with a padded collar, built for everyday walking and city use." },
+        new Product { Id = "5",  Category = "outerwear", Price = 129.00m, Title = "Summit Rain Shell",
+            Description = "Lightweight waterproof shell with taped seams, packs into its own pocket, breathable enough for wet hikes." },
+        new Product { Id = "6",  Category = "casual",    Price = 69.00m,  Title = "Classic Denim Jacket",
+            Description = "Cotton denim jacket for everyday casual wear, no weather protection." },
+        new Product { Id = "7",  Category = "casual",    Price = 49.00m,  Title = "Striped Polo Shirt",
+            Description = "Breathable cotton polo with a clean collar, suitable for relaxed office days and weekends." },
+        new Product { Id = "8",  Category = "midlayer",  Price = 89.00m,  Title = "Merino Wool Sweater",
+            Description = "Warm mid-layer sweater, moisture-wicking, ideal for cool dry weather, not wind or waterproof." },
+        new Product { Id = "9",  Category = "accessories", Price = 29.00m, Title = "Chunky Knit Beanie",
+            Description = "Soft ribbed beanie for cold mornings, fits close to the head and holds warmth well." },
+        new Product { Id = "10", Category = "outerwear", Price = 25.00m,  Title = "Packable Rain Poncho",
+            Description = "Emergency waterproof poncho that folds into a pouch, fully seals out rain for sudden downpours." },
+        new Product { Id = "11", Category = "activewear", Price = 159.00m, Title = "Insulated Ski Bib Pants",
+            Description = "Waterproof, windproof insulated bib pants built for snow sports and freezing, wet conditions." },
+        new Product { Id = "12", Category = "activewear", Price = 45.00m,  Title = "Quick-Dry Board Shorts",
+            Description = "Fast-drying swim shorts for the beach or pool, not intended for rain or cold." },
+        new Product { Id = "13", Category = "casual",    Price = 19.00m,  Title = "Graphic Cotton T-Shirt",
+            Description = "Soft printed t-shirt for everyday wear, simple fit and lightweight feel." },
+        new Product { Id = "14", Category = "footwear",  Price = 119.00m, Title = "Weatherproof Hiking Boots",
+            Description = "Sturdy lace-up boots with a grippy sole and water-resistant upper for rough trails and wet streets." },
+        new Product { Id = "15", Category = "midlayer",  Price = 99.00m,  Title = "Lightweight Down Vest",
+            Description = "Packable insulated vest for core warmth in cool weather, not wind or waterproof." },
+        new Product { Id = "16", Category = "footwear",  Price = 74.00m,  Title = "Canvas Low-Top Shoes",
+            Description = "Casual canvas shoes with a flexible sole for everyday errands and warm-weather wear." },
+        new Product { Id = "17", Category = "outerwear", Price = 145.00m, Title = "City Puffer Jacket",
+            Description = "Synthetic-insulated puffer with a water-resistant coating, warm for city winters, light rain only." },
+        new Product { Id = "18", Category = "outerwear", Price = 55.00m,  Title = "Hooded PVC Raincoat",
+            Description = "Fully waterproof PVC raincoat with attached hood, built for heavy sustained downpours on the daily commute." },
+        new Product { Id = "19", Category = "accessories", Price = 34.00m, Title = "Wool Bucket Hat",
+            Description = "Soft wool hat with a short brim for cooler weather and casual style." },
+        new Product { Id = "20", Category = "formal",    Price = 259.00m, Title = "Wool Business Overcoat",
+            Description = "Formal wool overcoat with wind resistance, smart winter outerwear for the office, not built for rain." },
+    ];
+}

@@ -1,0 +1,37 @@
+@baseUrl = https://xxx.westeurope-01.azurewebsites.net
+@functionKey = YOUR KEY
+@searchTerm = I need a waterproof shoe
+@productCategory = footwear
+@productId = 16
+
+### Seed products
+POST {{baseUrl}}/api/products/seed
+Accept: application/json
+x-functions-key: {{functionKey}}
+
+### Search products
+GET {{baseUrl}}/api/products/search?q={{searchTerm}}
+Accept: application/json
+x-functions-key: {{functionKey}}
+
+### Update product Price
+PUT {{baseUrl}}/api/products/{{productCategory}}/{{productId}}
+Accept: application/json
+Content-Type: application/json
+x-functions-key: {{functionKey}}
+
+{
+  "price": 100
+}
+
+### Update product Description
+PUT {{baseUrl}}/api/products/{{productCategory}}/{{productId}}
+Accept: application/json
+Content-Type: application/json
+x-functions-key: {{functionKey}}
+
+{
+  "title": "Canvas Low-Top Shoes",
+  "description": "Casual canvas shoes with a flexible sole for everyday errands and warm-weather wear and waterproof."
+}
+
